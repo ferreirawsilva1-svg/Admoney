@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdMoney</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f3;font-family:Arial,sans-serif;color:#17251d}
+header{background:#087b45;color:white;padding:25px 20px;border-radius:0 0 25px 25px}
+header h1{margin:0;font-size:27px}
+header p{margin:7px 0 0;color:#d6f5e3}
+main{padding:18px;max-width:500px;margin:auto}
+.balance{background:#087b45;color:white;padding:23px;border-radius:18px}
+.balance small{opacity:.85}
+.balance h2{font-size:35px;margin:10px 0}
+.card{background:white;padding:18px;border-radius:16px;margin-top:16px;box-shadow:0 3px 12px #0000000b}
+.card h3{margin:0 0 8px}
+button{background:#087b45;color:white;border:0;padding:13px;border-radius:10px;width:100%;font-size:15px;font-weight:bold;margin-top:12px}
+.secondary{background:#e5f3e9;color:#087b45}
+nav{display:flex;justify-content:space-around;background:white;padding:17px;position:sticky;bottom:0;margin-top:20px}
+nav span{font-size:13px;text-align:center}
+.note{font-size:12px;color:#777;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>AdMoney 💚</h1>
+<p>Seu entretenimento vale recompensas!</p>
+</header>
+<main>
+<section class="balance">
+<small>Seu saldo demonstrativo</small>
+<h2 id="saldo">R$ 0,00</h2>
+<small>Continue explorando o AdMoney!</small>
+</section>
+
+<div class="card">
+<h3>🎬 Vídeos</h3>
+<p>Assista conteúdos e descubra recompensas.</p>
+<button onclick="alert('Área de vídeos em desenvolvimento!')">Assistir vídeos</button>
+</div>
+
+<div class="card">
+<h3>🧠 Perguntas</h3>
+<p>Responda perguntas e teste seus conhecimentos.</p>
+<button onclick="alert('Quiz em desenvolvimento!')">Jogar quiz</button>
+</div>
+
+<div class="card">
+<h3>🎮 Jogos</h3>
+<p>Divirta-se com nossos desafios.</p>
+<button onclick="alert('Jogos em desenvolvimento!')">Ver jogos</button>
+</div>
+
+<div class="card">
+<h3>💸 Saque via Pix</h3>
+<p>Futuramente você poderá solicitar seus pagamentos.</p>
+<button class="secondary" onclick="alert('Sistema de pagamentos em desenvolvimento!')">Área de saque</button>
+</div>
+
+<p class="note">Versão inicial de demonstração. Ainda não existem recompensas ou pagamentos reais.</p>
+</main>
+<nav>
+<span>🏠<br>Início</span>
+<span>🎬<br>Vídeos</span>
+<span>🎮<br>Jogos</span>
+<span>👤<br>Perfil</span>
+</nav>
+</body>
+</html>
